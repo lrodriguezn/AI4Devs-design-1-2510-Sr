@@ -18,3 +18,21 @@ Continuando con el proceso ahora se requiere un Diseño del sistema a alto nivel
 
 ## Prompts para generar Diagrama C4 del Servicio de Vacantes
 por ultimo genera Diagrama C4 que llegue en profundidad al Servicio de Vacantes
+
+## Prompts para definir las 5 historias de usuario principales
+Vamos a trabajar en la creacion de 5 historias de usuario de las funcionalidades principales para la aplicacion de ATS.
+Seguir la siguiente estructura estandar para la creacion de las historias de usuarios
+
+Formato estándar: "Como [tipo de usuario], quiero [realizar una acción] para [obtener un beneficio]".
+Descripción: Una descripción concisa y en lenguaje natural de la funcionalidad que el usuario desea.
+Criterios de Aceptación: Condiciones específicas que deben cumplirse para considerar la User Story como "terminada", éstos deberian de seguir un formato similar a “Dado que” [contexto inicial], "cuando” [acción realizada], “entonces” [resultado esperado].
+Notas adicionales:  Notas que puedan ayudar al desarrollo de la historia
+Tareas: Lista de tareas y subtareas para que esta historia pueda ser completada
+
+## Prompts para creacion de backlog 
+Estima por cada item en el backlog (genera una tabla markdown):
+Impacto en el usuario y valor del negocio.
+Urgencia basada en tendencias del mercado y feedback de usuarios.
+Complejidad y esfuerzo estimado de implementación.
+Riesgos y dependencias entre tareas.
+
